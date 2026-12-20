@@ -2,7 +2,7 @@
 
 # Prompt Engineering Playground
 
-**A hands-on portfolio project for designing prompts and composing practical LLM workflows.**
+**A personal project exploring prompt engineering and practical LLM workflows.**
 
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![LangChain LCEL](https://img.shields.io/badge/LangChain-LCEL-1C3C3C?logo=langchain&logoColor=white)
@@ -11,9 +11,7 @@
 
 </div>
 
-This project turns prompt-engineering concepts into a small, runnable Python workbench. It compares prompt strategies, builds reusable chat templates, composes sequential and parallel chains with LangChain Expression Language (LCEL), and demonstrates common text tasks against IBM watsonx.ai.
-
-It is an independent learning and portfolio project by **Sami Kasasbeh**. It was written to practice ideas covered in generative AI coursework; it is not course material and is not affiliated with IBM, Coursera, or LangChain.
+This project is a place to experiment with prompt design and reusable LLM workflows. It compares prompt strategies, builds chat templates, composes sequential and parallel chains with LangChain Expression Language (LCEL), and demonstrates common text tasks with IBM watsonx.ai.
 
 ## Project at a glance
 
@@ -145,7 +143,3 @@ Use python -m prompt_workbench --help to see every example. In VS Code, the incl
 - [LangChain prompt templates](https://python.langchain.com/docs/concepts/prompt_templates/)
 - [LangChain IBM integration](https://docs.langchain.com/oss/python/integrations/providers/ibm)
 - [IBM watsonx.ai Python SDK](https://ibm.github.io/watsonx-ai-python-sdk/)
-
----
-
-**Portfolio note:** This repository demonstrates prompt design, Python project organization, environment-based configuration, and LCEL composition through small experiments. It is intended as a clear starting point for discussion and further iteration.
