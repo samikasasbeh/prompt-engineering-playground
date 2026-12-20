@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-engineering-playground"
+version = "0.1.0"
+description = "A portfolio project exploring prompt engineering and LangChain LCEL."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-core==1.9.5",
+    "langchain-ibm==1.1.2",
+    "python-dotenv==1.2.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["prompt_workbench*"]
