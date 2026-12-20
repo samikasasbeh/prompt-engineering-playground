@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+  <title id="title">Prompt Engineering Playground workflow</title>
+  <desc id="desc">A request is normalized, formatted by a chat prompt, sent to IBM watsonx.ai, and parsed into text. A parallel workflow fans the same input out to summary, sentiment, and translation branches.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111d32"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8194b2"/></marker>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#020617" flood-opacity=".36"/></filter>
+  </defs>
+  <rect width="1200" height="590" rx="28" fill="url(#bg)"/>
+  <circle cx="1080" cy="80" r="138" fill="#2563eb" opacity=".08"/><circle cx="80" cy="520" r="160" fill="#7c3aed" opacity=".07"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="58" y="58" fill="#a8b8d2" font-size="14" font-weight="700" letter-spacing="2.4">PROMPT ENGINEERING PLAYGROUND</text>
+    <text x="58" y="102" fill="#f8fafc" font-size="30" font-weight="700">From prompt to useful output</text>
+    <text x="58" y="130" fill="#9aabc5" font-size="15">A readable LCEL pipeline, with an optional parallel fan-out for independent tasks.</text>
+  </g>
+  <g filter="url(#shadow)" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g><rect x="58" y="190" width="190" height="112" rx="17" fill="#17243a" stroke="#344766"/><text x="78" y="237" fill="#93c5fd" font-size="13" font-weight="700">01</text><text x="78" y="266" fill="#f1f5f9" font-size="18" font-weight="650">Input</text><text x="78" y="287" fill="#98a9c1" font-size="13">Text + variables</text></g>
+    <g><rect x="298" y="190" width="205" height="112" rx="17" fill="#17243a" stroke="#344766"/><text x="318" y="237" fill="#93c5fd" font-size="13" font-weight="700">02</text><text x="318" y="266" fill="#f1f5f9" font-size="18" font-weight="650">RunnableLambda</text><text x="318" y="287" fill="#98a9c1" font-size="13">Trim and normalize</text></g>
+    <g><rect x="553" y="190" width="205" height="112" rx="17" fill="#17243a" stroke="#4c3b79"/><text x="573" y="237" fill="#d8c8ff" font-size="13" font-weight="700">03</text><text x="573" y="266" fill="#f1f5f9" font-size="18" font-weight="650">ChatPromptTemplate</text><text x="573" y="287" fill="#b7a9d8" font-size="13">Format role + request</text></g>
+    <g><rect x="808" y="190" width="190" height="112" rx="17" fill="#17243a" stroke="#344766"/><text x="828" y="237" fill="#93c5fd" font-size="13" font-weight="700">04</text><text x="828" y="266" fill="#f1f5f9" font-size="18" font-weight="650">ChatWatsonx</text><text x="828" y="287" fill="#98a9c1" font-size="13">Generate a response</text></g>
+    <g><rect x="1048" y="190" width="110" height="112" rx="17" fill="#17243a" stroke="#344766"/><text x="1068" y="237" fill="#93c5fd" font-size="13" font-weight="700">05</text><text x="1068" y="266" fill="#f1f5f9" font-size="18" font-weight="650">Parser</text><text x="1068" y="287" fill="#98a9c1" font-size="13">Plain text</text></g>
+  </g>
+  <g stroke="#8194b2" stroke-width="2" fill="none" marker-end="url(#arrow)"><path d="M248 246H288"/><path d="M503 246H543"/><path d="M758 246H798"/><path d="M998 246H1038"/></g>
+  <path d="M655 318V359H255" fill="none" stroke="#9b87f5" stroke-width="1.7" stroke-dasharray="6 7" opacity=".8"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="58" y="385" fill="#c4b5fd" font-size="14" font-weight="700" letter-spacing="1.8">OPTIONAL PARALLEL WORKFLOW</text><text x="58" y="410" fill="#91a3bd" font-size="14">RunnableParallel sends the same prepared input to independent chains.</text></g>
+  <g filter="url(#shadow)" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="58" y="446" width="190" height="84" rx="15" fill="#17243a" stroke="#4c3b79"/><text x="78" y="480" fill="#f1f5f9" font-size="17" font-weight="650">One input</text><text x="78" y="505" fill="#b7a9d8" font-size="13">fan-out in parallel</text>
+    <rect x="354" y="435" width="222" height="48" rx="13" fill="#202747" stroke="#51427e"/><rect x="354" y="493" width="222" height="48" rx="13" fill="#202747" stroke="#51427e"/><rect x="354" y="551" width="222" height="30" rx="13" fill="#202747" stroke="#51427e"/>
+    <text x="376" y="465" fill="#ede9fe" font-size="15" font-weight="600">Summary branch</text><text x="376" y="523" fill="#ede9fe" font-size="15" font-weight="600">Sentiment branch</text><text x="376" y="572" fill="#ede9fe" font-size="15" font-weight="600">Spanish translation</text>
+    <rect x="713" y="459" width="271" height="91" rx="15" fill="#142a3b" stroke="#2d5a74"/><text x="737" y="493" fill="#f1f5f9" font-size="17" font-weight="650">Combined result</text><text x="737" y="520" fill="#a8c3d6" font-size="13">A dictionary with one value per branch</text>
+  </g>
+  <g stroke="#9b87f5" stroke-width="1.8" fill="none" marker-end="url(#arrow)"><path d="M248 488H318V459H344"/><path d="M248 488H344"/><path d="M248 488H318V566H344"/></g>
+  <g stroke="#8194b2" stroke-width="1.8" fill="none" marker-end="url(#arrow)"><path d="M576 459H640V486H703"/><path d="M576 517H703"/><path d="M576 566H640V523H703"/></g>
+  <g fill="#7f91ac" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12"><text x="1004" y="483">Prompts and model</text><text x="1004" y="502">calls stay explicit and</text><text x="1004" y="521">easy to compare.</text></g>
+</svg>
