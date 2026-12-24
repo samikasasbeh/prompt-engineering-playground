@@ -13,13 +13,17 @@
 
 This project is a place to experiment with prompt design and reusable LLM workflows. It compares prompt strategies, builds chat templates, composes sequential and parallel chains with LangChain Expression Language (LCEL), and demonstrates common text tasks with IBM watsonx.ai.
 
-## Project at a glance
+## What's included
 
-- **Prompt strategies:** basic instruction, zero-shot, one-shot, few-shot, reasoning-style prompting, and a self-consistency exercise.
-- **Reusable components:** parameterized ChatPromptTemplate objects, a small RunnableLambda input-normalization step, and StrOutputParser for plain-text results.
-- **Composed workflows:** sequential LCEL chains and a RunnableParallel workflow that summarizes, classifies sentiment, and translates the same input.
-- **Applied examples:** summarization, source-grounded question answering, classification, SQL drafting, role-based writing, and review analysis.
-- **Developer setup:** VS Code launch configuration, pinned dependencies, environment-based credentials, and a preview mode that does not call a model.
+| Feature | What it does | Where to look |
+| --- | --- | --- |
+| Basic and zero-shot prompts | Runs direct instructions or classifies a review without examples. | [prompting.py](prompt_workbench/prompting.py) |
+| One-shot and few-shot prompts | Uses one translation example or several intent-label examples to guide the response. | [prompting.py](prompt_workbench/prompting.py) |
+| Reasoning and self-consistency exercises | Requests a brief solution outline or compares three independently generated responses. | [Prompt exercises](prompt_workbench/prompting.py) · [CLI comparison](prompt_workbench/cli.py) |
+| Reusable prompt and output stages | Cleans inputs, formats chat messages, calls the model and extracts text. | [chains.py](prompt_workbench/chains.py) |
+| Applied prompts | Provides summarization, source-grounded QA, classification, SQL drafting, role writing and review analysis. | [applications.py](prompt_workbench/applications.py) |
+| Parallel workflow | Runs summary, sentiment and Spanish translation branches on the same text. | [`parallel` in applications.py](prompt_workbench/applications.py) |
+| Model setup and previews | Configures watsonx.ai from environment variables and lets you preview examples without a model call. | [model.py](prompt_workbench/model.py) · [cli.py](prompt_workbench/cli.py) |
 
 ## How a request moves through the project
 
